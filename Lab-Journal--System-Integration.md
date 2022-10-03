@@ -1,0 +1,1 @@
+I had to look up some information on google to make sure I was picking the right one for example the intel 6th gen. 
