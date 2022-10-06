@@ -1,0 +1,1 @@
+I had issues finding the wattages as it seemed to low. I also closed out of tabs but I shouldn't had because I had to re-find them in the end.
