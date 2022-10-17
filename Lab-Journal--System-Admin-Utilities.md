@@ -1,0 +1,1 @@
+I had issues getting the switch to run with the du command and trying to find a command that worked.
